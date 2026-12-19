@@ -80,6 +80,7 @@ Authenticate via OAuth on first connect, then invoke any `aschere/*` Actor direc
 ---
 
 ### 2. Global KYB (GLEIF LEI) & OFAC Sanctions Screener (`aschere/global-kyb-sanctions-screener-mcp`)
+- **One-click Public Task**: [Screen Apple Inc & Sberbank OFAC & LEI](https://apify.com/aschere/global-kyb-sanctions-screener-mcp/examples/screen-apple-inc-sberbank-ofac-lei)
 - **Store**: [apify.com/aschere/global-kyb-sanctions-screener-mcp](https://apify.com/aschere/global-kyb-sanctions-screener-mcp)
 - **Pricing**: `$2.50 / 1,000` (`$0.0025` per `entity-screened`; `$0.00` for invalid or empty input).
 
@@ -117,6 +118,7 @@ Authenticate via OAuth on first connect, then invoke any `aschere/*` Actor direc
 ---
 
 ### 3. B2B Domain Contact, DNS/MX & Tech-Stack Enricher (`aschere/b2b-domain-contact-tech-enricher`)
+- **One-click Public Task**: [Enrich Apify & Stripe B2B Domains](https://apify.com/aschere/b2b-domain-contact-tech-enricher/examples/enrich-apify-stripe-b2b-domains)
 - **Store**: [apify.com/aschere/b2b-domain-contact-tech-enricher](https://apify.com/aschere/b2b-domain-contact-tech-enricher)
 - **Pricing**: `$1.80 / 1,000` (`$0.0018` per `domain-enriched`; `$0.00` for unreachable domains with no HTTP or DNS records).
 
@@ -154,6 +156,7 @@ Authenticate via OAuth on first connect, then invoke any `aschere/*` Actor direc
 ---
 
 ### 4. ATS Hiring Intent & Tech-Stack Signals (`aschere/ats-hiring-intent-signals-mcp`)
+- **One-click Public Task**: [Extract Stripe & Spotify ATS Job Signals](https://apify.com/aschere/ats-hiring-intent-signals-mcp/examples/extract-stripe-spotify-ats-job-signals)
 - **Store**: [apify.com/aschere/ats-hiring-intent-signals-mcp](https://apify.com/aschere/ats-hiring-intent-signals-mcp)
 - **Pricing**: `$1.20 / 1,000` (`$0.0012` per `job-signal-extracted`; `$0.00` for filtered-out roles).
 
@@ -189,6 +192,7 @@ Authenticate via OAuth on first connect, then invoke any `aschere/*` Actor direc
 ---
 
 ### 5. Apple App Store Intel & Pain-Point Review Miner (`aschere/apple-app-store-intel-mcp`)
+- **One-click Public Task**: [Mine Notion iOS App Store Pain Reviews](https://apify.com/aschere/apple-app-store-intel-mcp/examples/mine-notion-ios-app-store-pain-reviews)
 - **Store**: [apify.com/aschere/apple-app-store-intel-mcp](https://apify.com/aschere/apple-app-store-intel-mcp)
 - **Pricing**: `$1.00 / 1,000` (`$0.001` per `appstore-record-extracted`; `$0.00` for filtered-out ratings).
 
